@@ -4,6 +4,7 @@ What’s new
 
 |  | Title | Date | Description |
 |----|----|----|----|
+| ![](./files/images/EV-charging-in-Chongqing.webp) | [Nature Comment: Global EV Transition Accelerated by the Strait of Hormuz](news/2026-12-17-nature-comment-ev-transition.llms.md) | 2026-12-17 | New Comment published in *Nature* shows technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits. |
 | ![](./files/images/Sweden-solar-farm-16-9.webp) | [Ahead of COP31, New Study Finds Solar Helped Prevent 13,000 Premature Deaths in Europe](news/2026-10-29-nexus-health-and-climate-benefits-of-solar-pv-in-the-eu.llms.md) | 2026-10-29 | New research finds \$116 billion in health and climate benefits across eight European countries between 2015 and 2021, with over 40% associated with imported solar panels. |
 | ![](./files/images/Nico-Antonucci.png) | [Lab Alumni Nico Antonucci Selected as New York State Senate Legislative Fellow](https://newscenter.baruch.cuny.edu/news/baruch-alumni-selected-for-legislative-fellowships-in-albany/) | 2026-09-30 | Lab alumni Nico Antonucci (Marxe Assistant, Fall 2023) selected as New York State Senate Legislative Fellow. Congratulations to Nico! |
 | ![](./files/images/baruch-college.webp) | [Baruch Professor Gang He Receives CUNY Research Award](https://newscenter.baruch.cuny.edu/news/baruch-professor-gang-he-receives-cuny-research-award/) | 2026-07-02 | Gang He, PhD, won the 2026 Sandi Cooper Award presented by the CUNY Academy. |

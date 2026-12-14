@@ -2,6 +2,14 @@
 
 Featured releases
 
+![](./files/images/EV-charging-in-Chongqing.webp)
+
+##### Nature Comment: Global EV Transition Accelerated by the Strait of Hormuz
+
+New Comment published in *Nature* shows technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace…
+
+Dec 17, 2026
+
 ![](./files/images/Sweden-solar-farm-16-9.webp)
 
 ##### Ahead of COP31, New Study Finds Solar Helped Prevent 13,000 Premature Deaths in Europe
@@ -41,13 +49,5 @@ Oct 8, 2025
 Comment published in *Nature* shows escalating construction expenses threaten to derail global progress on atomic energy. China offers lessons on how to rein in costs.
 
 Jul 28, 2025
-
-![](./files/images/baruch-college.webp)
-
-##### Baruch College Faculty Included in World’s Top Scientist List
-
-Dr. Gang He is included in Stanford University and Elsevier’s “World’s Top 2% Scientists” list for 2024.
-
-Oct 22, 2024
 
 [More Releases »](more-news.llms.md)

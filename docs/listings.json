@@ -14,6 +14,7 @@
   {
     "listing": "/more-news.html",
     "items": [
+      "/news/2026-12-17-nature-comment-ev-transition.html",
       "/news/2026-10-29-nexus-health-and-climate-benefits-of-solar-pv-in-the-eu.html",
       "/news/2025-12-17-sloan-grant-drivers-and-impacts-domestic-manufacturing.html",
       "/news/2025-10-08-one-earth-imported-solar-pv-health-and-climate-benefits-in-the-united-states.html",
@@ -44,6 +45,7 @@
   {
     "listing": "/news.html",
     "items": [
+      "/news/2026-12-17-nature-comment-ev-transition.html",
       "/news/2026-10-29-nexus-health-and-climate-benefits-of-solar-pv-in-the-eu.html",
       "/news/2025-12-17-sloan-grant-drivers-and-impacts-domestic-manufacturing.html",
       "/news/2025-10-08-one-earth-imported-solar-pv-health-and-climate-benefits-in-the-united-states.html",
@@ -176,6 +178,10 @@
   },
   {
     "listing": "/news/2026-10-29-nexus-health-and-climate-benefits-of-solar-pv-in-the-eu.html",
+    "items": []
+  },
+  {
+    "listing": "/news/2026-12-17-nature-comment-ev-transition.html",
     "items": []
   }
 ]
