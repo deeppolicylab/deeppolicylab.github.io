@@ -2,6 +2,16 @@
 
 Featured papers and articles
 
+![](./files/images/journal/nature.avif)
+
+##### How the oil crisis is reshaping the electric-vehicle transition
+
+*Nature*
+
+Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits.
+
+Dec 16, 2026
+
 ![](./files/images/journal/nexus.jpg)
 
 ##### Health and climate benefits of solar photovoltaics in Europe and the role of imports
@@ -11,16 +21,6 @@ Featured papers and articles
 Solar generation avoided 47 million tonnes of carbon dioxide and more than 13,000 premature deaths, yielding \$116.2 billion in monetized benefits (about \$150 per installed…
 
 Oct 29, 2026
-
-![](./files/images/journal/commsearth.jpg)
-
-##### Aligning offshore wind deployment with local priorities to accelerate power system decarbonization
-
-*Communications Earth & Environment*
-
-Offshore wind can bolster the energy self-sufficiency of coastal provinces, shifting them from net electricity importers to exporters. It also reduces the need for energy…
-
-Apr 21, 2026
 
 ![](./files/images/journal/nature-reviews-clean-tech.jpg)
 

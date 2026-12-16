@@ -4,7 +4,7 @@ image: "/files/images/EV-charging-in-Chongqing.webp"
 description: "New Comment published in *Nature* shows technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits. "
 #author: "Gang He"
 categories: [paper, featured]
-date: "2026-12-17"
+date: "2026-12-16"
 title-block-banner: false
 #page-layout: full
 #from: markdown+emoji
@@ -37,21 +37,28 @@ listing:  #an example of listing external links
 #  sort-ui: true
 #  filter-ui: true
   contents:
-    - path: https://www.gc.cuny.edu/news/chinas-nuclear-power-development-strategy-holds-key-lower-costs
+    - path: https://www.gc.cuny.edu/news/gas-pump-price-shock-reveals-growing-us-electric-vehicle-problem-researchers-find
       image: /files/images/university/cuny.png
       title: "Gas Pump Price Shock Reveals a Growing U.S. Electric Vehicle Problem, Researchers Find"
       subtitle: "CUNY Graduate Center"
       author: Office of Communications and Marketing
       description: "A “Nature” article co-authored by Professor Gang He suggests that American drivers are becoming more vulnerable to oil price swings even as electric vehicles become more affordable in much of the world."
       date: "2026-12-16"   
+    - path: https://mediarelations.gwu.edu/global-oil-crisis-accelerates-electric-vehicle-transition-national-policies-determine-who-benefits
+      image: /files/images/university/gwu.png
+      title: "Global Oil Crisis Accelerates Electric Vehicle Transition, but National Policies Determine Who Benefits, Researchers Find"
+      subtitle: "George Washington University"
+      author: Media Relations
+      description: "The 2026 Strait of Hormuz oil crisis is accelerating the global transition to electric vehicles, but government policies and industrial strategies are creating sharply different outcomes across countries.."
+      date: "2026-12-16"   
 
-    - path: https://hub.jhu.edu/2025/07/28/curbing-nuclear-power-plant-costs/
+    - path: https://www.aalto.fi/en/news/the-global-oil-crisis-is-supercharging-the-ev-transition-its-national-policy-thats-pumping-the
       image: /files/images/university/aalto-u.avif
       title: "The global oil crisis is supercharging the EV transition–it’s national policy that’s pumping the brakes"
       subtitle: "Aalto University"
-      author: Jill Rosen
+      author: Media Relations
       description: "The world is shifting into ‘Energy Transition 2.0’—a new era in which clean technologies can compete economically with fossil-fuel alternatives. Striking national variations in the pace of transition are less influenced by cost and technology than by government choices, say researchers."
-      date: "2026-12-16" 
+      date: "2026-12-16"   
 ---
 
 <!--This is my personal clarity, please delete or replace with your own clarity-->
@@ -64,7 +71,7 @@ listing:  #an example of listing external links
 
 Publication: *Nature*  
 Date: December 16, 2026  
-Links: Published [paper](https://www.nature.com/articles/d41586-026-04032-9);  SharedIt [fulltext](https://rdcu.be/eyaXW);  Preprint [pdf](https://drganghe.github.io/files/papers/2025-nature-nuclear-costs.pdf); Supplemental Information [pdf](https://media.nature.com/original/magazine-assets/d41586-025-02341-z/51274736)   
+Links: Published [paper](https://www.nature.com/articles/d41586-026-04032-9);  SharedIt [fulltext](https://rdcu.be/oUWUje2yVQPa);  Preprint [pdf](https://drganghe.github.io/files/papers/2026-nature-ev-transition.pdf); Supplemental Information [pdf](https://media.nature.com/original/magazine-assets/d41586-026-04032-9/54099430)   
 
 
 ## Authors
@@ -97,7 +104,13 @@ China produced about two-thirds of the world's battery electric vehicles in the 
 
 ![A solar-powered EV charging station at a highway service area in Chongqing; photo by Gang He](/files/images/EV-charging-in-Chongqing.webp)
 
-The researchers describe this shift as consistent with "Energy Transition 2.0"—a new era in which clean technologies can compete economically with fossil-fuel alternatives, while trade, industrial policy, and geopolitical choices increasingly determine their adoption.
+“Countries face a difficult balancing act: They want affordable electric vehicles to reduce oil dependence, but they also want to create good-quality jobs, develop domestic industries, and strengthen supply-chain resilience,” Gang He, Associate Professor at Baruch College and the Graduate Center, City University of New York, said. “Our research shows that the choice is not simply between free trade and protectionism. Strategic partnerships, investment, and carefully designed industrial policies can help countries capture the benefits of electrification while building long-term economic capabilities.”
+
+“The United States is moving in the opposite direction from much of the world,” said co-author John Helveston, an associate professor at George Washington University. “While other countries are expanding access to affordable electric vehicles, U.S. policies have restricted consumer choices and weakened incentives for manufacturers. As a result, American drivers remain more exposed to volatile gasoline prices, even as competitive electric vehicles become increasingly available elsewhere.”
+
+“The same oil shock is producing very different outcomes across countries,” said lead-author Hengrui Liu, an associate research scholar at the Climate Policy Lab at Tufts University. “Our analysis shows that nations embracing EV imports and international manufacturing partnerships are seeing much faster growth in electric vehicle adoption. Access to affordable technology matters, but government policies ultimately determine how quickly consumers can benefit.” 
+
+“We are entering Energy Transition 2.0, when clean technologies are more than alternatives supported by climate policies, but competitive solutions to energy security and affordability challenges,” said co-author Elizabeth Wilson, an associate professor at Aalto University. “The Strait of Hormuz crisis demonstrates that the biggest barriers to accelerating the EV transition are shifting from technology and cost to politics, trade, and industrial policy.” 
 
 The study concludes that governments must balance affordable access to clean technologies with domestic manufacturing, employment, and supply-chain resilience. These lessons extend beyond EVs to solar panels, batteries, and other clean energy industries.
 
@@ -110,24 +123,6 @@ This convergence presents an unprecedented opportunity to simultaneously address
 The research highlights why countries facing the same global energy shock are experiencing markedly different outcomes and how policy choices made today could shape their economic competitiveness, exposure to future energy crises, and ability to benefit from the global clean energy transition for decades to come.
 
 
-Suggested quotes:
-Hengrui Liu — Associate Research Scholar, Tufts University
-Global EV market trends and divergent national responses
-"The same oil shock is producing very different outcomes across countries. Our analysis shows that nations embracing EV imports and international manufacturing partnerships are seeing much faster growth in electric vehicle adoption. Access to affordable technology matters, but government policies ultimately determine how quickly consumers can benefit."
-
-Gang He — Associate Professor, Baruch College and the Graduate Center, City University of New York
-Global industrial policy and international cooperation
-"Countries face a difficult balancing act: they want affordable electric vehicles to reduce oil dependence, but they also want good-quality jobs, develop domestic industries, and strengthen supply-chain resilience. Our research shows that the choice is not simply between free trade and protectionism. Strategic partnerships, investment, and carefully designed industrial policies can help countries capture the benefits of electrification while building long-term economic capabilities."
-
-John Helveston — Associate Professor, George Washington University
-U.S. EV policy and competitiveness
-"The United States is moving in the opposite direction from much of the world. While other countries are expanding access to affordable electric vehicles, U.S. policies have restricted consumer choices and weakened incentives for manufacturers. As a result, American drivers remain more exposed to volatile gasoline prices, even as competitive electric vehicles become increasingly available elsewhere."
-
-Elizabeth Wilson — Associate Professor, Aalto University, Professor, Dartmouth College (on leave)
-Energy Transition 2.0 and energy security
-"We are entering Energy Transition 2.0, when clean technologies are more than alternatives supported by climate policies, but competitive solutions to energy security and affordability challenges. The Strait of Hormuz crisis demonstrates that the biggest barriers to accelerating the EV transition are shifting from technology and cost to politics, trade, and industrial policy."
-
-
 
 ## Press Releases
 
@@ -136,7 +131,7 @@ Energy Transition 2.0 and energy security
 
 **Citation**
 
-- Liu, Hengrui, Gang He, John Helveston, and Elizabeth Wilson. 2026. “Can China break the ‘cost curse’ of nuclear power?” *Nature*, 643: 1186-1188. <https://doi.org/10.1038/d41586-025-02341-z>.
+- Liu, Hengrui, Gang He, John Paul Helveston, and Elizabeth J. Wilson. 2026. “How the oil crisis is reshaping the electric-vehicle transition”. *Nature*. 660: 988-991. <https://doi.org/10.1038/d41586-026-04032-9>.
 
 Learn [more](https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/index.html) about the research.
 

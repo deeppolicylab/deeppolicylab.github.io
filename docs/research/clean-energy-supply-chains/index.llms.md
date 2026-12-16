@@ -12,6 +12,16 @@ Global clean energy supply chains stand at a critical intersection of integratio
 
 ## Featured publications
 
+![](../../files/images/journal/nature.avif)
+
+##### How the oil crisis is reshaping the electric-vehicle transition
+
+*Nature*
+
+Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits.
+
+Dec 16, 2026
+
 ![](../../files/images/journal/nexus.jpg)
 
 ##### Health and climate benefits of solar photovoltaics in Europe and the role of imports
@@ -41,16 +51,6 @@ Oct 8, 2025
 Strengthening regulations and domestic supply chains could be key to making nuclear power more economically viable.
 
 Jul 31, 2025
-
-![](https://www.climateworks.org/wp-content/uploads/2023/12/Sustainable-clean-energy-supply-chain-blog-thumbnail_12.5.23.png)
-
-##### Advancing a just, resilient, and sustainable clean energy supply chain
-
-*ClimateWorks Blog*
-
-In addressing the challenges and maximizing the benefits, there is a pressing need for a commonly agreed framework for a just, resilient, and sustainable clean energy supply…
-
-Dec 5, 2023
 
 [More Publications »](../../more-publications.llms.md#category=supply-chain)
 

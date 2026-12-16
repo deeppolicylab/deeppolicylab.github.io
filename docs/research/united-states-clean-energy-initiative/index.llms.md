@@ -12,6 +12,16 @@ The United States is the world’s largest economy and the second-largest emitte
 
 ## Featured publications
 
+![](../../files/images/journal/nature.avif)
+
+##### How the oil crisis is reshaping the electric-vehicle transition
+
+*Nature*
+
+Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits.
+
+Dec 16, 2026
+
 ![](../../files/images/journal/one-earth-logo.jpg)
 
 ##### Imported solar photovoltaics contributed to health and climate benefits in the United States

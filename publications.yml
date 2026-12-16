@@ -1,3 +1,13 @@
+    - path: https://doi.org/10.1038/d41586-026-04032-9
+      image: /files/images/journal/nature.avif
+      title: "How the oil crisis is reshaping the electric-vehicle transition"
+#      author: 
+      subtitle: "*Nature*"
+      description: "Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits."
+      date: "2026-12-16"
+      fulltext: "[preprint](https://drganghe.github.io/files/papers/2026-nature-ev-transition.pdf)"
+      categories: [featured, ev, supply-chain, europe, germany, china, united-states] 
+
     - path: https://doi.org/10.1016/j.ynexs.2026.100177
       image: /files/images/journal/nexus.jpg
       title: "Health and climate benefits of solar photovoltaics in Europe and the role of imports"
@@ -38,7 +48,7 @@
       description: "Offshore wind can bolster the energy self-sufficiency of coastal provinces, shifting them from net electricity importers to exporters. It also reduces the need for energy storage in a grid with high renewable penetration and drives substantial local investment and job creation."
  #     doi: "10.1038/s43247-026-03533-9"
       fulltext: "[pdf](https://www.nature.com/articles/s43247-026-03533-9.pdf)"
-      categories: [featured, wind, china, power-system]
+      categories: [wind, china, power-system]
 
     - path: https://doi.org/10.1016/j.apenergy.2026.127726
       image: /files/images/journal/applied-energy-logo.jpg

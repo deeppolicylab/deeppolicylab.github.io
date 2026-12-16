@@ -4,11 +4,11 @@ Featured releases
 
 ![](./files/images/EV-charging-in-Chongqing.webp)
 
-##### Nature Comment: Global EV Transition Accelerated by the Strait of Hormuz
+##### Nature Comment: How the Oil Crisis is Reshaping the Electric-vehicle Transition
 
 New Comment published in *Nature* shows technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace…
 
-Dec 17, 2026
+Dec 16, 2026
 
 ![](./files/images/Sweden-solar-farm-16-9.webp)
 

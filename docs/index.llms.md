@@ -12,6 +12,12 @@ Deep analysis, Deep insights, for Deep decarbonization
 
 What’s new
 
+![](./files/images/EV-charging-in-Chongqing.webp)
+
+##### Nature Comment: How the Oil Crisis is Reshaping the Electric-vehicle Transition
+
+Dec 16, 2026
+
 ![](./files/images/CSIS.jpg)
 
 ##### Workshop: Made in America? Unpacking the Drivers and Impacts of Domestic Clean Energy Manufacturing
@@ -23,12 +29,6 @@ Nov 12, 2026
 ##### Ahead of COP31, New Study Finds Solar Helped Prevent 13,000 Premature Deaths in Europe
 
 Oct 29, 2026
-
-![](./files/images/ucsd.webp)
-
-##### 2026 Workshop on Open Modeling Carbon Neutrality of the Power Sector
-
-Oct 8, 2026
 
 [More News](more-news.llms.md)
 
@@ -72,6 +72,14 @@ What we do
 
 Read our work
 
+![](./files/images/journal/nature.avif)
+
+##### How the oil crisis is reshaping the electric-vehicle transition
+
+*Nature*
+
+Dec 16, 2026
+
 ![](./files/images/journal/nexus.jpg)
 
 ##### Health and climate benefits of solar photovoltaics in Europe and the role of imports
@@ -87,13 +95,5 @@ Oct 29, 2026
 *Energy Economics*
 
 Sep 1, 2026
-
-![](./files/images/journal/one-earth-logo.jpg)
-
-##### How Hard Are Hard-to-Abate Sectors? Rethinking Industrial Decarbonization Pathways
-
-*One Earth*
-
-Aug 21, 2026
 
 [Read more](more-publications.llms.md)

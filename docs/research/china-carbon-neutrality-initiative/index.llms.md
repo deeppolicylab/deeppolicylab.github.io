@@ -12,6 +12,16 @@ China is the world’s largest emitter of greenhouse gases. It has set a target 
 
 ## Featured publications
 
+![](../../files/images/journal/nature.avif)
+
+##### How the oil crisis is reshaping the electric-vehicle transition
+
+*Nature*
+
+Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits.
+
+Dec 16, 2026
+
 ![](../../files/images/journal/energy-economics.jpeg)
 
 ##### Resilience planning for power systems under deep climate uncertainty
@@ -41,16 +51,6 @@ Apr 21, 2026
 Integrating the SWITCH-China capacity expansion model with a carbon trading module, we evaluate the potential carbon profits and costs of currently operating ETS-regulated…
 
 Mar 21, 2026
-
-![](../../files/images/journal/erl.png)
-
-##### Coal Mine Workers in the Climate Transition: Subnational Vulnerability Disparities in China and India
-
-*Environmental Research Letters*
-
-Beyond national climate ambitions, differences in mining productivity, local economic diversification, labour concentration, and employment patterns drive subnational…
-
-Feb 12, 2026
 
 [More Publications »](../../more-publications.llms.md#category=china)
 
