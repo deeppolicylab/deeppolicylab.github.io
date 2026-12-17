@@ -88,7 +88,7 @@ New Nature Comment explores strategies to accelerate the global EV transition as
 
 An international team of researchers from Tufts University, Baruch College and the Graduate Center at the City University of New York, George Washington University, Dartmouth College, and Aalto University (Finland) finds that the 2026 Strait of Hormuz oil crisis is accelerating the global transition to electric vehicles (EVs), but government policies and industrial strategies are creating sharply different outcomes across countries.
 
-In a new Comment published in Nature, titled “Global EV Transition Accelerated by the Strait of Hormuz,” the researchers argue that the world has entered a new phase of the energy transition. EVs are no longer driven by climate policies and subsidies; they are now competitive technologies that can reduce oil dependence, strengthen energy security, and lower transportation costs.
+In a new Comment published in *Nature*, titled “[How the oil crisis is reshaping the electric-vehicle transition](https://www.nature.com/articles/d41586-026-04032-9)”, the researchers argue that the world has entered a new phase of the energy transition. EVs are no longer driven by climate policies and subsidies; they are now competitive technologies that can reduce oil dependence, strengthen energy security, and lower transportation costs.
 
 Analyzing EV sales and production across 63 markets, the team identifies three national strategies countries are adopting to navigate China's dominant position in global EV manufacturing:
 
