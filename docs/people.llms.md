@@ -28,23 +28,11 @@ Postdoctoral Researcher, CUNY Baruch College
 
 CUNY Undergraduate Climate Scholar, CUNY Brooklyn College
 
-![](./files/headshots/kyaw-san-win.webp)
-
-##### Kyaw San Win
-
-CUNY Undergraduate Climate Scholar, CUNY Borough of Manhattan Community College
-
 ![](./files/headshots/daniel-yadgarov.webp)
 
 ##### Daniel YADGAROV
 
 Macaulay Honors Student, CUNY Baruch College
-
-![](./files/images/we-need-you.png)
-
-##### Yahao ZHANG
-
-Incoming Visiting Student/Ph.D. Candidate, Wuhan University
 
 ## Team and Alumni News
 
@@ -78,6 +66,7 @@ Incoming Visiting Student/Ph.D. Candidate, Wuhan University
 
 |  | Name | Role/Affiliation | Started | Ended |
 |----|----|----|----|----|
+| ![](./files/headshots/kyaw-san-win.webp) | [Kyaw San Win](https://www.linkedin.com/in/kyaw-san-w-804a6737a) | CUNY Undergraduate Climate Scholar, CUNY BMCC | 2026-09 | 2026-12 |
 | ![](./files/headshots/samid-rahman.jpg) | [Samid RAHMAN](https://www.linkedin.com/in/samid-sadeem-033b74306/) | CUNY Undergraduate Climate Scholar, Manhattan Community College | 2025-09 | 2025-12 |
 | ![](./files/images/we-need-you.png) | Samuel LEE | Research Assistant/Friends Seminary | 2025-08 | 2025-12 |
 | ![](./files/headshots/xinyang-che.jpg) | [Xinyang CHE](https://xinyang-che.github.io) | Research Assistant/ M.S., Xi’an Jiaotong University | 2025-06 | 2025-12 |

@@ -22,9 +22,7 @@ listing:  #an example of listing external links
     - /people/gang-he-associate.yml
     - /people/kaifang-luo.yml 
     - /people/daniel-yadgarov.yml
-    - /people/yahao-zhang.yml
     - /people/leslieann-peers-roman.yml
-    - /people/kyaw-san-win.yml
     - /people/jacob-fain.yml
 
 - id: lab-alumni
@@ -62,6 +60,7 @@ listing:  #an example of listing external links
     - /people/oliver-niedbala.yml   
     - /people/samid-rahman.yml
     - /people/mariah-galindo.yml 
+    - /people/kyaw-san-win.yml    
 
 - id: team-news
   sort: "date desc"
