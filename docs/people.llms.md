@@ -66,8 +66,8 @@ Macaulay Honors Student, CUNY Baruch College
 
 |  | Name | Role/Affiliation | Started | Ended |
 |----|----|----|----|----|
-| ![](./files/headshots/kyaw-san-win.webp) | [Kyaw San Win](https://www.linkedin.com/in/kyaw-san-w-804a6737a) | CUNY Undergraduate Climate Scholar, CUNY BMCC | 2026-09 | 2026-12 |
-| ![](./files/headshots/samid-rahman.jpg) | [Samid RAHMAN](https://www.linkedin.com/in/samid-sadeem-033b74306/) | CUNY Undergraduate Climate Scholar, Manhattan Community College | 2025-09 | 2025-12 |
+| ![](./files/headshots/kyaw-san-win.webp) | [Kyaw San Win](https://www.linkedin.com/in/kyaw-san-w-804a6737a) | CUNY Undergraduate Climate Scholar, BMCC | 2026-09 | 2026-12 |
+| ![](./files/headshots/samid-rahman.jpg) | [Samid RAHMAN](https://www.linkedin.com/in/samid-sadeem-033b74306/) | CUNY Undergraduate Climate Scholar, BMCC | 2025-09 | 2025-12 |
 | ![](./files/images/we-need-you.png) | Samuel LEE | Research Assistant/Friends Seminary | 2025-08 | 2025-12 |
 | ![](./files/headshots/xinyang-che.jpg) | [Xinyang CHE](https://xinyang-che.github.io) | Research Assistant/ M.S., Xi’an Jiaotong University | 2025-06 | 2025-12 |
 | ![](./files/headshots/junki-choi.jpg) | [Jun-Ki CHOI](https://udayton.edu/directory/engineering/mechanical-and-aerospace/choi_jun-ki.php) | Anderson Endowed Chair Professor, University of Dayton | 2025-05 | 2025-09 |
