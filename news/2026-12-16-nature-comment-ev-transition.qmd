@@ -131,7 +131,7 @@ The research highlights why countries facing the same global energy shock are ex
 
 **Citation**
 
-- Liu, Hengrui, Gang He, John Paul Helveston, and Elizabeth J. Wilson. 2026. “How the oil crisis is reshaping the electric-vehicle transition”. *Nature*. 660: 988-991. <https://doi.org/10.1038/d41586-026-04032-9>.
+- Liu, Hengrui, Gang He, John Paul Helveston, and Elizabeth J. Wilson. 2026. “How the oil crisis is reshaping the electric-vehicle transition”. *Nature* 660: 988-991. <https://doi.org/10.1038/d41586-026-04032-9>.
 
 Learn [more](https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/index.html) about the research.
 

@@ -1,7 +1,14 @@
-/* Wrap the listing table container to allow horizontal scrolling */
-.quarto-listing-table {
-  display: block;
+
+/* Allow horizontal scrolling on smaller screens */
+#lab-alumni {
   width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+}
+
+/* Make the listing table fill the available width */
+.quarto-listing-table {
+  display: table;
+  width: 100% !important;
+  table-layout: auto;
 }
